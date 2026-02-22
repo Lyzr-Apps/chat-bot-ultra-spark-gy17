@@ -1,0 +1,25 @@
+{
+  "agents": [
+    {
+      "agent_name": "Chat Agent",
+      "agent_id": "699b652e978865675630652c",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    }
+  ],
+  "workflow": {
+    "nodes": ["input_node", "chat_agent", "output_node"],
+    "edges": [
+      {"source": "input_node", "target": "chat_agent"},
+      {"source": "chat_agent", "target": "output_node"}
+    ]
+  }
+}
